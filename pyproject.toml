@@ -7,12 +7,16 @@ requires-python = ">=3.14"
 dependencies = [
     "ddgs>=9.16.1",
     "edge-tts>=7.3.1",
+    "kokoro>=0.9.4",
     "langchain>=1.5.0",
     "langchain-groq>=1.2.0",
     "livekit-agents[groq,silero]~=1.8",
+    "livekit-plugins-cartesia>=1.8.12",
     "livekit-plugins-groq>=1.8.12",
     "livekit-plugins-silero>=1.8.12",
+    "numpy>=2.5.4",
     "python-dotenv>=1.2.4",
     "requests>=2.34.2",
+    "soundfile>=0.14.0",
     "yfinance>=1.8.0",
 ]
